@@ -60,7 +60,7 @@ export default function DetalheScreen({ route, navigation }) {
         {/* TODO: quando implementar o estado isSalvo, use:
             onPress={() => setIsSalvo(prev => !prev)}
             style={[styles.botao, isSalvo && styles.botaoAtivo]}
-            texto: isSalvo ? 'Remover da Lista' : 'Adicionar a Lista' */}
+            texto: isSalvo ? 'Remover da Lista' : 'Adicionar a Lista' */} 
         <TouchableOpacity
           onPress={() => setIsSalvo((prev) => !prev)}
           style={[styles.botao, isSalvo && styles.botaoAtivo]}
